@@ -1,0 +1,833 @@
+\documentclass{standalone}
+\usepackage{tikz}
+\usetikzlibrary{patterns}
+\begin{document}
+\begin{tikzpicture}[scale=0.4]
+\begin{scope}[xshift=0cm,yshift=2cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{0}, \Delta X_{23}^{0}$)}};
+\draw (5, 2) node{\textsf{$SC$}};
+\end{scope}
+\begin{scope}[xshift=6cm,yshift=2cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Y_{01}^{0}, \Delta Y_{23}^{0}$)}};
+\draw (5, 2) node{\textsf{$SR$}};
+\end{scope}
+\begin{scope}[xshift=11.7cm,yshift=2cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Z'^{0}_{01}, \Delta Z'^{0}_{23}$)}};
+\draw (5, 2) node{\textsf{$MC$}};
+\end{scope}
+\begin{scope}[xshift=18.3cm,yshift=2cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta W'^{0}_{01}, \Delta W'^{0}_{23}$)}};
+\draw (5, 2) node{\textsf{$\oplus$}};
+\end{scope}
+\begin{scope}[xshift=25cm,yshift=4cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=red] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta STK'^{0}_{01}, \Delta STK'^{0}_{23}$)}};
+\end{scope}
+\begin{scope}[xshift=32cm,yshift=2cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{1}, \Delta X_{23}^{1}$)}};
+\end{scope}
+\begin{scope}[xshift=0cm,yshift=-4cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{1}, \Delta X_{23}^{1}$)}};
+\draw (5, 2) node{\textsf{$SC$}};
+\end{scope}
+\begin{scope}[xshift=6cm,yshift=-4cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Y_{01}^{1}, \Delta Y_{23}^{1}$)}};
+\draw (5, 2) node{\textsf{$SR$}};
+\end{scope}
+\begin{scope}[xshift=11.7cm,yshift=-4cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Z'^{1}_{01}, \Delta Z'^{1}_{23}$)}};
+\draw (5, 2) node{\textsf{$MC$}};
+\end{scope}
+\begin{scope}[xshift=18.3cm,yshift=-4cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta W'^{1}_{01}, \Delta W'^{1}_{23}$)}};
+\draw (5, 2) node{\textsf{$\oplus$}};
+\end{scope}
+\begin{scope}[xshift=25cm,yshift=-2cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta STK'^{1}_{01}, \Delta STK'^{1}_{23}$)}};
+\end{scope}
+\begin{scope}[xshift=32cm,yshift=-4cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{2}, \Delta X_{23}^{2}$)}};
+\end{scope}
+\begin{scope}[xshift=0cm,yshift=-10cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{2}, \Delta X_{23}^{2}$)}};
+\draw (5, 2) node{\textsf{$SC$}};
+\end{scope}
+\begin{scope}[xshift=6cm,yshift=-10cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Y_{01}^{2}, \Delta Y_{23}^{2}$)}};
+\draw (5, 2) node{\textsf{$SR$}};
+\end{scope}
+\begin{scope}[xshift=11.7cm,yshift=-10cm]
+\draw[fill=lightgray] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=lightgray] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Z'^{2}_{01}, \Delta Z'^{2}_{23}$)}};
+\draw (5, 2) node{\textsf{$MC$}};
+\end{scope}
+\begin{scope}[xshift=18.3cm,yshift=-10cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=red] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta W'^{2}_{01}, \Delta W'^{2}_{23}$)}};
+\draw (5, 2) node{\textsf{$\oplus$}};
+\end{scope}
+\begin{scope}[xshift=25cm,yshift=-8cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=red] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=red] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=red] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta STK'^{2}_{01}, \Delta STK'^{2}_{23}$)}};
+\end{scope}
+\begin{scope}[xshift=32cm,yshift=-10cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{3}, \Delta X_{23}^{3}$)}};
+\end{scope}
+\begin{scope}[xshift=0cm,yshift=-16cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{3}, \Delta X_{23}^{3}$)}};
+\draw (5, 2) node{\textsf{$SC$}};
+\end{scope}
+\begin{scope}[xshift=6cm,yshift=-16cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=lightgray] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Y_{01}^{3}, \Delta Y_{23}^{3}$)}};
+\draw (5, 2) node{\textsf{$SR$}};
+\end{scope}
+\begin{scope}[xshift=11.7cm,yshift=-16cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=lightgray] (3, 3) rectangle (4, 4);
+\draw[fill=lightgray] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=lightgray] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=lightgray] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Z'^{3}_{01}, \Delta Z'^{3}_{23}$)}};
+\draw (5, 2) node{\textsf{$MC$}};
+\end{scope}
+\begin{scope}[xshift=18.3cm,yshift=-16cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta W'^{3}_{01}, \Delta W'^{3}_{23}$)}};
+\draw (5, 2) node{\textsf{$\oplus$}};
+\end{scope}
+\begin{scope}[xshift=25cm,yshift=-14cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta STK'^{3}_{01}, \Delta STK'^{3}_{23}$)}};
+\end{scope}
+\begin{scope}[xshift=32cm,yshift=-16cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{4}, \Delta X_{23}^{4}$)}};
+\end{scope}
+\begin{scope}[xshift=0cm,yshift=-22cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=lightgray] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{4}, \Delta X_{23}^{4}$)}};
+\draw (5, 2) node{\textsf{$SC$}};
+\end{scope}
+\begin{scope}[xshift=6cm,yshift=-22cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=lightgray] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=red] (3, 2) rectangle (4, 3);
+\draw[fill=lightgray] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=lightgray] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Y_{01}^{4}, \Delta Y_{23}^{4}$)}};
+\draw (5, 2) node{\textsf{$SR$}};
+\end{scope}
+\begin{scope}[xshift=11.7cm,yshift=-22cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=red] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=lightgray] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=lightgray] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Z'^{4}_{01}, \Delta Z'^{4}_{23}$)}};
+\draw (5, 2) node{\textsf{$MC$}};
+\end{scope}
+\begin{scope}[xshift=18.3cm,yshift=-22cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=red] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta W'^{4}_{01}, \Delta W'^{4}_{23}$)}};
+\draw (5, 2) node{\textsf{$\oplus$}};
+\end{scope}
+\begin{scope}[xshift=25cm,yshift=-20cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=red] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta STK'^{4}_{01}, \Delta STK'^{4}_{23}$)}};
+\end{scope}
+\begin{scope}[xshift=32cm,yshift=-22cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{5}, \Delta X_{23}^{5}$)}};
+\end{scope}
+\begin{scope}[xshift=0cm,yshift=-28cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{5}, \Delta X_{23}^{5}$)}};
+\draw (5, 2) node{\textsf{$SC$}};
+\end{scope}
+\begin{scope}[xshift=6cm,yshift=-28cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=lightgray] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Y_{01}^{5}, \Delta Y_{23}^{5}$)}};
+\draw (5, 2) node{\textsf{$SR$}};
+\end{scope}
+\begin{scope}[xshift=11.7cm,yshift=-28cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=lightgray] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Z'^{5}_{01}, \Delta Z'^{5}_{23}$)}};
+\draw (5, 2) node{\textsf{$MC$}};
+\end{scope}
+\begin{scope}[xshift=18.3cm,yshift=-28cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta W'^{5}_{01}, \Delta W'^{5}_{23}$)}};
+\draw (5, 2) node{\textsf{$\oplus$}};
+\end{scope}
+\begin{scope}[xshift=25cm,yshift=-26cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta STK'^{5}_{01}, \Delta STK'^{5}_{23}$)}};
+\end{scope}
+\begin{scope}[xshift=32cm,yshift=-28cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{6}, \Delta X_{23}^{6}$)}};
+\end{scope}
+\begin{scope}[xshift=0cm,yshift=-36cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=lightgray] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{6}, \Delta X_{23}^{6}$)}};
+\draw (5, 2) node{\textsf{$SC$}};
+\end{scope}
+\begin{scope}[xshift=6cm,yshift=-36cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=red] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Y_{01}^{6}, \Delta Y_{23}^{6}$)}};
+\draw (5, 2) node{\textsf{$\oplus$}};
+\end{scope}
+\begin{scope}[xshift=13cm,yshift=-34cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=red] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta STK^{6}_{01}, \Delta STK^{6}_{23}$)}};
+\end{scope}
+\begin{scope}[xshift=20cm,yshift=-36cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta Z_{01}^{6}, \Delta Z_{23}^{6}$)}};
+\draw (5, 2) node{\textsf{$SR$}};
+\end{scope}
+\begin{scope}[xshift=26cm,yshift=-36cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta W_{01}^{6}, \Delta W_{23}^{6}$)}};
+\draw (5, 2) node{\textsf{$MC$}};
+\end{scope}
+\begin{scope}[xshift=32cm,yshift=-36cm]
+\draw[fill=white] (0, 3) rectangle (1, 4);
+\draw[fill=white] (1, 3) rectangle (2, 4);
+\draw[fill=white] (2, 3) rectangle (3, 4);
+\draw[fill=white] (3, 3) rectangle (4, 4);
+\draw[fill=white] (0, 2) rectangle (1, 3);
+\draw[fill=white] (1, 2) rectangle (2, 3);
+\draw[fill=white] (2, 2) rectangle (3, 3);
+\draw[fill=white] (3, 2) rectangle (4, 3);
+\draw[fill=white] (0, 1) rectangle (1, 2);
+\draw[fill=white] (1, 1) rectangle (2, 2);
+\draw[fill=white] (2, 1) rectangle (3, 2);
+\draw[fill=white] (3, 1) rectangle (4, 2);
+\draw[fill=white] (0, 0) rectangle (1, 1);
+\draw[fill=white] (1, 0) rectangle (2, 1);
+\draw[fill=white] (2, 0) rectangle (3, 1);
+\draw[fill=white] (3, 0) rectangle (4, 1);
+\draw (2,4.7) node{\textsf{($\Delta X_{01}^{7}, \Delta X_{23}^{7}$)}};
+\end{scope}
+\end{tikzpicture}
+\end{document}

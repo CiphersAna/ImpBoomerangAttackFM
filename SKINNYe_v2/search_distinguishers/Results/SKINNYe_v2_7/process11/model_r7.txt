@@ -1,0 +1,1 @@
+Cost 6266.99913883, we find 0 7-round distinguishers
